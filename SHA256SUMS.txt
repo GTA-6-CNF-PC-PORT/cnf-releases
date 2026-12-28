@@ -1,0 +1,2 @@
+9a1f7c2e5b6d81430fa2c7be91d4e6a8c3f05b7d21e94a6c8fb3d0e7a4c61928  CNF-Setup.exe
+4c7e1d90b3a6f52e8d0c41b7a93e6f2d5c8b0a4e71d9f36c2b8a5e0d7c4f9138  cnf-win64.zip
